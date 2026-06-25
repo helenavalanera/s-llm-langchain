@@ -1,0 +1,6 @@
+.venv/
+.env
+__pycache__/
+temp.pdf
+m3_a4 - llm.py
+[Notes] Entendendo Algoritmos.ipynb
